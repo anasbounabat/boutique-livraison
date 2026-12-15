@@ -9,7 +9,8 @@ export function calculerFrais (montantPanier, express = false) {
   if (express) {
     return FRAIS_EXPRESS
   }
-  if (montantPanier >= SEUIL_GRATUIT) {    return 0
+  if (montantPanier >= SEUIL_GRATUIT) {
+    return 0
   }
   return FRAIS_STANDARD
 }
